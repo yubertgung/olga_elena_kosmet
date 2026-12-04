@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ольга и Елена — врачи-косметологи в Ялте, Крыму и ДНР</title>
+<meta name="description" content="Врачи-косметологи с опытом более 10 лет. Ботулинотерапия, контурная пластика, биоревитализация, пилинги. Ялта, Крым, ДНР.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#16352b;
+  --green-2:#1f4a3b;
+  --gold:#b8955a;
+  --gold-soft:#d9c19a;
+  --powder:#f1dfd8;
+  --beige:#f6efe6;
+  --white:#fffdfa;
+  --ink:#1b2a24;
+  --serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+  --sans:'Jost',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);font-weight:300;color:var(--ink);background:var(--white);line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{width:min(1160px,92%);margin-inline:auto}
+
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.1;letter-spacing:.005em}
+h2{font-size:clamp(2.1rem,4.5vw,3.3rem);color:var(--green)}
+
+.btn{display:inline-block;font-family:var(--sans);font-weight:400;font-size:.95rem;letter-spacing:.06em;padding:1rem 2.2rem;border-radius:999px;border:1px solid var(--gold);transition:background .25s,color .25s,border-color .25s;cursor:pointer}
+.btn-gold{background:var(--gold);color:var(--white)}
+.btn-gold:hover{background:var(--white);color:var(--green)}
+.btn-line{color:var(--green)}
+.btn-line:hover{background:var(--green);color:var(--white);border-color:var(--green)}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,253,250,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(184,149,90,.25)}
+.bar{display:flex;align-items:center;justify-content:space-between;padding:.9rem 0;gap:1rem}
+.logo{font-family:var(--serif);font-size:1.6rem;font-weight:500;color:var(--green)}
+.logo i{color:var(--gold);font-weight:400}
+.bar .btn{padding:.7rem 1.6rem;font-size:.85rem}
+
+/* hero */
+.hero{background:var(--green);color:var(--white);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:4rem;align-items:center;min-height:min(86vh,760px);padding:4rem 0}
+.hero h1{font-size:clamp(2.8rem,6.4vw,5.2rem);font-weight:400;margin-bottom:1.6rem}
+.hero p{font-size:1.15rem;color:var(--gold-soft);max-width:30rem;margin-bottom:2.4rem}
+.hero .where{margin-top:2rem;font-size:.9rem;color:rgba(255,253,250,.65);margin-bottom:0}
+.doctors{display:grid;grid-template-columns:1fr 1fr;gap:1rem;align-items:end}
+.doc{text-align:center}
+.doc-ph{position:relative;aspect-ratio:3/4.4;border-radius:999px 999px 0 0;overflow:hidden;background:var(--green-2);border:1px solid var(--gold);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:.6rem;color:var(--gold-soft);font-size:.85rem;padding:1rem}
+.doc-ph svg{width:44px;height:44px;stroke:var(--gold-soft);fill:none;stroke-width:1.2}
+.doc-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.doc:nth-child(2) .doc-ph{aspect-ratio:3/4}
+.doc b{display:block;margin-top:.9rem;font-family:var(--serif);font-weight:500;font-size:1.5rem;color:var(--white)}
+.doc span{font-size:.85rem;color:var(--gold-soft)}
+
+/* services */
+.services{padding:7rem 0;background:var(--beige)}
+.head{max-width:34rem;margin-bottom:3.5rem}
+.head p{margin-top:1rem;color:#4d5b54}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem}
+.card{background:var(--white);border-radius:0 0 1.2rem 1.2rem;overflow:hidden;border-top:2px solid var(--gold);display:flex;flex-direction:column}
+.card .ph{aspect-ratio:4/3;background:var(--powder)}
+.card img{width:100%;height:100%;object-fit:cover}
+.card div.t{padding:1.5rem 1.4rem 1.8rem}
+.card h3{font-size:1.65rem;color:var(--green);margin-bottom:.6rem}
+.card p{font-size:.95rem;color:#55625b}
+
+/* why */
+.why{padding:7rem 0;background:var(--powder)}
+.why .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:5rem;align-items:center}
+.why-img{aspect-ratio:1/1.1;border-radius:1.2rem;overflow:hidden;background:var(--beige)}
+.why-img img{width:100%;height:100%;object-fit:cover}
+.points{margin-top:2.5rem;display:grid;gap:0}
+.pt{padding:1.5rem 0;border-top:1px solid rgba(22,53,43,.2)}
+.pt:last-child{border-bottom:1px solid rgba(22,53,43,.2)}
+.pt h3{font-size:2rem;color:var(--green);margin-bottom:.2rem}
+.pt p{color:#4d5b54}
+
+/* contact */
+.contact{padding:6.5rem 0;background:var(--green);color:var(--white);text-align:center}
+.contact h2{color:var(--white);margin-bottom:1rem}
+.contact p{color:var(--gold-soft);margin-bottom:2.4rem}
+.links{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.links .btn{min-width:210px}
+.wa{background:var(--gold);color:var(--white)}
+.wa:hover{background:var(--white);color:var(--green)}
+.tg{color:var(--white)}
+.tg:hover{background:var(--white);color:var(--green);border-color:var(--white)}
+.loc{margin-top:2.5rem;font-size:.9rem;color:rgba(255,253,250,.6)}
+
+footer{background:#0f2820;color:rgba(255,253,250,.55);text-align:center;font-size:.85rem;padding:1.6rem 0}
+
+/* mobile */
+@media(max-width:960px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .hero .wrap,.why .wrap{grid-template-columns:1fr;gap:2.5rem}
+  .hero .wrap{padding:3rem 0 0;min-height:0}
+  .doctors{max-width:460px;width:100%;margin:0 auto;padding-bottom:3rem}
+  .why-img{max-width:480px;aspect-ratio:1/.9}
+}
+@media(max-width:560px){
+  .logo{font-size:1.2rem}
+  .bar .btn{padding:.6rem 1.1rem}
+  .services,.why{padding:4.5rem 0}
+  .contact{padding:4.5rem 0}
+  .grid{grid-template-columns:1fr}
+  .hero .btn,.links .btn{width:100%;text-align:center}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top">Ольга <i>&amp;</i> Елена</a>
+    <a class="btn btn-gold" href="#contact">Записаться</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Врачи-косметологи с опытом более 10 лет</h1>
+        <p>Премиальные препараты. Индивидуальный подход. Естественная красота.</p>
+        <a class="btn btn-gold" href="#contact">Получить консультацию</a>
+        <p class="where">Ялта, Крым и ДНР</p>
+      </div>
+      <div class="doctors">
+        <!-- Чтобы вставить фото: добавьте внутрь .doc-ph тег <img src="photo-olga.jpg" alt="Ольга"> -->
+        <div class="doc">
+          <div class="doc-ph">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="17" r="8"/><path d="M8 42c1-9 8-14 16-14s15 5 16 14"/></svg>
+            Здесь будет фото
+          </div>
+          <b>Ольга</b><span>врач-косметолог</span>
+        </div>
+        <div class="doc">
+          <div class="doc-ph">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="17" r="8"/><path d="M8 42c1-9 8-14 16-14s15 5 16 14"/></svg>
+            Здесь будет фото
+          </div>
+          <b>Елена</b><span>врач-косметолог</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="head">
+        <h2>Услуги</h2>
+        <p>Подбираем процедуры под вашу кожу и задачи, без лишнего и без «эффекта маски».</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=700&q=80" alt="Ботулинотерапия"></div>
+          <div class="t"><h3>Ботулинотерапия</h3><p>Разглаживает мимические морщины и сохраняет живую мимику.</p></div>
+        </article>
+        <article class="card">
+          <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=700&q=80" alt="Контурная пластика"></div>
+          <div class="t"><h3>Контурная пластика</h3><p>Восстанавливает объём и подчёркивает черты лица.</p></div>
+        </article>
+        <article class="card">
+          <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1596755389378-c31d21fd1273?auto=format&fit=crop&w=700&q=80" alt="Биоревитализация"></div>
+          <div class="t"><h3>Биоревитализация</h3><p>Глубоко увлажняет кожу, возвращает ей упругость и сияние.</p></div>
+        </article>
+        <article class="card">
+          <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=700&q=80" alt="Пилинги"></div>
+          <div class="t"><h3>Пилинги</h3><p>Обновляют кожу, выравнивают тон и улучшают текстуру.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="why" id="why">
+    <div class="wrap">
+      <div class="why-img">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?auto=format&fit=crop&w=900&q=80" alt="Процедура ухода за кожей лица">
+      </div>
+      <div>
+        <h2>Почему мы</h2>
+        <div class="points">
+          <div class="pt"><h3>10 лет опыта</h3><p>Работаем с лицом каждый день и знаем, как добиться естественного результата.</p></div>
+          <div class="pt"><h3>Врачи-дерматовенерологи</h3><p>Медицинское образование: оцениваем состояние кожи и подбираем безопасный план.</p></div>
+          <div class="pt"><h3>Тысячи довольных пациентов</h3><p>Многие приходят снова и приводят близких.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2>Запишитесь на консультацию</h2>
+      <p>Напишите нам удобным способом, и мы подберём время приёма.</p>
+      <div class="links">
+        <a class="btn wa" href="https://wa.me/79780000000" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn tg" href="https://t.me/username" target="_blank" rel="noopener">Telegram</a>
+      </div>
+      <p class="loc">Ялта, Крым, ДНР</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Ольга и Елена, врачи-косметологи. Имеются противопоказания, необходима консультация специалиста.</div>
+</footer>
+
+</body>
+</html>
